@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011646-B5D5-TriangleFreeEdgeChromaticCubeRootEighteenUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8afcadaf8a616a96257e522959ceb783988f9ac98265498a2a64bb00228709b4",
+      "source": {
+        "revision": "2ecbcd5e56677b184c2b5300c89ca308131dc663",
+        "path": "README.md",
+        "sha256": "6a6d306865f13e79cf69185bd03de32e0cfab7815c0d04f2a452ae8729926674",
+        "authors": [
+          "Wouter Cames van Batenburg"
+        ],
+        "locator": "Erdős Problem 1104 discussion, post 1502, paragraph beginning “Moreover”, the edge-count inequality and “Perhaps the same will be true for the chromatic number instead”.",
+        "prior_credit": "Wouter Cames van Batenburg tentatively suggested that the fractional bounds might extend to ordinary chromatic number. Martinsson and Steiner proved this edge coefficient for fractional chromatic number. Davies and Illingworth gave the ordinary bound with coefficient three to the five-thirds power."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $m\\ge 2$, let $g(m)$ be the maximum ordinary chromatic number of a triangle-free graph with exactly $m$ edges. Is it true that for every $\\varepsilon>0$ and all sufficiently large $m$,\n$$\ng(m)\\le(\\sqrt[3]{18}+\\varepsilon)\\left(\\frac{m}{(\\log m)^2}\\right)^{1/3}?\n$$",
+          "title": "Cube-root-of-eighteen upper coefficient for coloring by edge count",
+          "value": "This tests the stated transfer from fractional to ordinary coloring at a fixed edge count."
+        },
+        "zh": {
+          "statement": "对每个整数 $m\\ge 2$，令 $g(m)$ 为恰有 $m$ 条边的无三角形图的最大普通色数。对每个 $\\varepsilon>0$，当 $m$ 充分大时，是否都有\n$$\ng(m)\\le(\\sqrt[3]{18}+\\varepsilon)\\left(\\frac{m}{(\\log m)^2}\\right)^{1/3}\n$$",
+          "title": "按边数计的无三角形图最大色数的十八立方根上界猜想",
+          "value": "本题检验在给定边数下，分数色数的上界能否推广到普通色数。"
+        }
+      }
+    }
+  }
 }
